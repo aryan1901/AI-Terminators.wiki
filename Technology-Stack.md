@@ -1,22 +1,22 @@
-## Frontend
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg"  width="40"/>
+### Frontend
+- React.js: https://react.dev/
+- Tailwind CSS: https://tailwindcss.com/
+- Axios: https://axios-http.com/
+- Framer Motion: https://www.framer.com/motion/
+- react-dropzone: https://react-dropzone.js.org/
+- react-card-flip: https://www.npmjs.com/package/react-card-flip
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-plain-wordmark.svg" width="40" height="40" />
+### Backend
+- FastAPI: https://fastapi.tiangolo.com/
+- Node.js: https://nodejs.org/
+- REST APIs: https://restfulapi.net/
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/axios/axios-plain-wordmark.svg" width="40"/>
-- Framer Motion
-- react-dropzone
-- react-card-flip
+### AI & Cloud Services
+- Translation APIs: https://cloud.google.com/translate
+- Text Summarization: https://huggingface.co/tasks/summarization
+- Speech-to-Text: https://cloud.google.com/speech-to-text
+- Text-to-Speech: https://cloud.google.com/text-to-speech
 
-## Backend
-- Python FastAPI / Node.js (API-based architecture)
-- RESTful services
-
-## AI & Cloud Services
-- Translation APIs
-- Text summarization models
-- Speech-to-text and text-to-speech services
-
-## Tools
-- GitHub for version control
-- GitHub Wiki for documentation
+### Tools
+- GitHub: https://github.com/
+- GitHub Wiki: https://docs.github.com/en/communities/documenting-your-project-with-wikis
