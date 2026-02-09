@@ -3,10 +3,10 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60" alt="React"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-plain-wordmark.svg" width="60" alt="TailWind CSS" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/axios/axios-plain.svg" width="60" alt="Axios"/>
-</p>- Framer Motion
-- react-dropzone
-- react-card-flip
-
+ <img src="https://raw.githubusercontent.com/framer/motion/main/.github/logo.svg" width="50"> <b>Framer Motion</b>&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/react-dropzone/react-dropzone/master/logo.svg" width="50"> <b>react-dropzone</b>&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/joshwcomeau/react-card-flip/master/logo.svg" width="50"> <b>react-card-flip</b>
+</p>
 ## Backend
 - Python FastAPI / Node.js (API-based architecture)
 - RESTful services
