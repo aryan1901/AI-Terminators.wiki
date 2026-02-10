@@ -5,16 +5,23 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/axios/axios-plain.svg" width="60" alt="Axios"/>
   </p>
 ## Backend
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="60" alt="Node.js">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="80" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg" width="60" alt="REST API">
-        
-</p>
-          
-- Python FastAPI / Node.js (API-based architecture)
-- RESTful services
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="60"><br>
+      <b>Node.js</b>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="60"><br>
+      <b>Python (FastAPI)</b>
+    </td>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg" width="60"><br>
+      <b>REST APIs</b>
+    </td>
+  </tr>
+</table>
 
 ## AI & Cloud Services
 - Translation APIs
