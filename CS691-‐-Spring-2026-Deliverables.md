@@ -7,27 +7,9 @@ AI ToolKit – Project Deliverables
 
 1b. [Download Sprint 1 Presentation Slides (PowerPoint)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
 
-[Watch Sprint 2 Presentation Video](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-2a. [View Sprint 2 Presentation Slides (PDF)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-2b. [Download Sprint 2 Presentation Slides (PowerPoint)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-[Watch Final Project Presentation Video](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-3a. [View Final Presentation Slides (PDF)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-3b. [Download Final Presentation Slides (PowerPoint)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
 📈 Sprint Burndown Charts & Completed Tasks
 
 [Sprint 1 – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-[Sprint 2 – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-[Sprint 3 – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-[Final Sprint – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
 
 📑 Project Documentation
 
