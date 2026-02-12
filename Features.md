@@ -2,122 +2,45 @@
 
 AI ToolKit integrates multiple AI-powered services into a unified, scalable platform designed for intelligent text processing, document analysis, and speech-based interaction.
 
-🌐 Language Translator (Text)
+🌐 1. Language Translator (Text)
+Transform text instantly across languages with intelligent processing.
+Supports translation between 50+ global languages
+Dynamic source and target language selection
+One-click copy or download translated output
+Maintains translation history for easy reference
+Designed for real-time and high-accuracy results
 
-A high-performance multilingual translation engine for real-time text conversion.
-
-🔹 Capabilities
-
-Supports 50+ global languages
-
-Dynamic source → target language detection
-
-Real-time translation processing
-
-Copy or download translated output
-
-Persistent translation history tracking
-
-🔹 Use Cases
-
-Academic research translation
-
-Business communication
-
-Cross-language collaboration
-
-📝 Text Summarizer
-
-An AI-driven summarization engine that converts long-form content into structured insights.
-
-🔹 Capabilities
-
-Summarizes articles, blogs, reports, and documents
-
-Adjustable summary depth:
-
-Short
-
-Medium
-
-Detailed
+📝 2. Text Summarizer
+Convert lengthy content into concise, structured insights.
+Summarize articles, reports, and paragraphs efficiently
+Choose summary depth: Short | Medium | Detailed
 
 Output formats:
-
 Bullet points
-
 Paragraph summaries
+Automatically highlights key sentences and important concepts
+Optimized for academic and professional use
 
-Highlights key sentences automatically
+📄 3. PDF to Flashcards Generator
+Turn study materials into interactive learning tools.
+Upload PDFs (lecture notes, textbooks, research papers)
+AI extracts core concepts and learning points
+Automatically generates Q&A flashcards
+Interactive flip-card interface for active learning
+Export flashcards in PDF or CSV format
+Ideal for exam preparation and revision
 
-🔹 Use Cases
+🎙️ 4. Live Voice Translator
+Real-time conversational AI translation.
+Seamless speech-to-text → translation → text-to-speech pipeline
+Displays both original and translated text
+Supports 20+ languages for cross-language communication
+Designed for live conversations and accessibility use cases
 
-Exam preparation
-
-Research review
-
-Executive brief generation
-
-📄 PDF to Flashcards Generator
-
-Transforms static documents into interactive learning experiences.
-
-🔹 Capabilities
-
-Upload lecture notes, textbooks, or research PDFs
-
-AI extracts core concepts and definitions
-
-Automatically generates structured Q&A flashcards
-
-Interactive flip-card UI for active recall learning
-
-Export flashcards as PDF or CSV
-
-🔹 Use Cases
-
-Competitive exam preparation
-
-University coursework revision
-
-Knowledge retention training
-
-🎙️ Live Voice Translator
-
-A real-time speech intelligence pipeline for conversational AI.
-
-🔹 Processing Flow
-
-Speech → Speech-to-Text → Translation → Text-to-Speech → Output
-
-🔹 Capabilities
-
-Real-time multilingual speech translation
-
-Displays both original and translated transcripts
-
-Supports 20+ languages
-
-Optimized for accessibility and live conversations
-
-🔊 Text-to-Speech (TTS)
-
-A neural speech synthesis module for converting text into expressive audio.
-
-🔹 Capabilities
-
-High-quality natural voice generation
-
-Multiple voice types (male/female, accents)
-
-Adjustable speed and pitch controls
-
-Download output in MP3 or WAV formats
-
-🔹 Use Cases
-
-Accessibility tools
-
-Audio content generation
-
-Language learning support
+🔊 5. Text-to-Speech (TTS)
+Convert written text into natural, expressive audio.
+Generate high-quality speech from text input
+Multiple voice options (male/female, accents)
+Adjustable speed and pitch control
+Download generated audio in MP3 or WAV formats
+Useful for accessibility and content narration
