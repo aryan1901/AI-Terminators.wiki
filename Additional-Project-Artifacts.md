@@ -1,6 +1,8 @@
 Product Personas
-[Persona 1 – University Student](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/AI-ToolKit-Persona-University-Student.pdf)
+## 👤 Product Personas
 
-Persona 2 – Working Professional
+- 🎓 [University Student Persona](https://github.com/aryan1901/AI-Terminators/blob/main/AI-ToolKit-Persona-University-Students.pdf)
 
-Persona 3 – Language Learner / Researcher
+- 💼 [Working Professional Persona](https://github.com/aryan1901/AI-Terminators/blob/main/AI-ToolKit-Persona-Working-Professional.pdf)
+
+- 🌍 [Language Learner Persona](https://github.com/aryan1901/AI-Terminators/blob/main/AI-ToolKit-Persona-Language-Learner.pdf)
