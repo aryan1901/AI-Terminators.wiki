@@ -1,3 +1,3 @@
-SmartAssist Portal is an integrated AI-powered web application designed to streamline document processing, intelligent text analysis, and speech-based interactions within a unified platform. The system combines multiple AI services into a single user-friendly interface, enabling users to translate text, summarize content, generate study flashcards, and perform real-time voice translation efficiently.
+AI Tool Kit is an integrated AI-powered web application designed to streamline document processing, intelligent text analysis, and speech-based interactions within a unified platform. The system combines multiple AI services into a single user-friendly interface, enabling users to translate text, summarize content, generate study flashcards, and perform real-time voice translation efficiently.
 
-The goal of SmartAssist Portal is to reduce manual effort, improve productivity, and enhance accessibility by leveraging modern AI technologies through a scalable client–server architecture.
+The goal of AI Tool Kit is to reduce manual effort, improve productivity, and enhance accessibility by leveraging modern AI technologies through a scalable client–server architecture.
