@@ -1,4 +1,4 @@
-# AI ToolKit -  Pace University Capstone Project
+# Smart Kit -  Pace University Capstone Project
 
 AI-Terminators is an all-in-one AI Toolkit that combines document processing,
 intelligent text analysis, and interactive learning features with a polished,
