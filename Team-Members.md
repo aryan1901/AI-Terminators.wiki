@@ -4,8 +4,8 @@
 
 ## 👤 Aryan Patel  
 🧑‍💼 *Scrum Lead / Product Owner*  
-🆔 **UID:** U12345678  
-📧 **Email:** ak1234n@pace.edu  
+🆔 **UID:** U01999176  
+📧 **Email:** ap48902n@pace.edu 
 
 📌 Responsible for backlog management, sprint planning, and requirement definition. Oversees overall project direction and coordination between teams.
 
@@ -31,8 +31,8 @@
 
 ## 👤 Bansari Shah  
 🎨 *Frontend Lead (React + Tailwind)*  
-🆔 **UID:** U23456789  
-📧 **Email:** bs7890n@pace.edu  
+🆔 **UID:** U01983468
+📧 **Email:** bs99957n@pace.edu  
 
 📌 Responsible for UI development, animations, API integration, and interactive components.
 
@@ -40,8 +40,8 @@
 
 ## 👤 Pratham Patel  
 ⚙️ *Backend Lead (Node/FastAPI)*  
-🆔 **UID:** U45678912  
-📧 **Email:** pp9012n@pace.edu  
+🆔 **UID:** U02002338
+📧 **Email:** pp16306n@pace.edu  
 
 📌 Builds REST APIs, handles file processing, validation, authentication, and database integration.
 
