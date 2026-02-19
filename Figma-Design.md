@@ -1,0 +1,3 @@
+[Figma-Design](https://www.figma.com/proto/yUduWbPZFGor6XOevaXh5A/capstone?node-id=1-2&t=yhN9lsMCmWTucdbd-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1)
+
+[Figma-Design-Admin](https://www.figma.com/proto/yUduWbPZFGor6XOevaXh5A/capstone?node-id=1-1207&t=yhN9lsMCmWTucdbd-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1207&show-proto-sidebar=1)
