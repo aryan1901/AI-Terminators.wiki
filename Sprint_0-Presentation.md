@@ -1,1 +1,1 @@
-[Sprint_0 Presentation](ProjectDocs/Artifacts/Additional Project Artifacts/Product Personas/Sprint_0_Presentation.pptx)
+[Sprint_0 Presentation](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Sprint_0_Presentation.pptx)
