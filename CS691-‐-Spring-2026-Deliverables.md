@@ -15,7 +15,7 @@ AI ToolKit – Project Deliverables
 ***
 # Sprint 1 
 
-* Deliverables
+> Deliverables
      [Sprint1-Demo](https://drive.google.com/file/d/10_J2IsXTmBgguqMe8hloFosy-wjnxjXy/view?usp=sharing)
 
 📑 Project Documentation
