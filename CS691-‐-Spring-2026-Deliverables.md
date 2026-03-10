@@ -11,10 +11,11 @@ AI ToolKit – Project Deliverables
 
 [Sprint 1 – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
 
-#Sprint 1
-  
+
 ***
-Deliverables
+#Sprint 1 
+
+* Deliverables
      [Sprint1-Demo](https://drive.google.com/file/d/10_J2IsXTmBgguqMe8hloFosy-wjnxjXy/view?usp=sharing)
 
 📑 Project Documentation
