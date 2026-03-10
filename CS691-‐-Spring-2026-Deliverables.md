@@ -11,6 +11,8 @@ AI ToolKit – Project Deliverables
 
 [Sprint 1 – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
 
+#[[Sprint 1]]
+
 📑 Project Documentation
 
 [Project Overview](https://github.com/aryan1901/AI-Terminators/wiki/Project-Overview)
