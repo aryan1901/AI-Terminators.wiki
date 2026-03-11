@@ -19,6 +19,7 @@ AI ToolKit – Project Deliverables
 * [Sprint1-Presenation Pdf](https://drive.google.com/file/d/1timMVhc37Ab7yKo8NC0a-gDozhE2G1dj/view?usp=sharing)
 * [Sprint1-Presentation Video](https://drive.google.com/file/d/19q9x-Ztfbh01g45lVWa8xKGdrglIpBAv/view?usp=sharing)
 * [Sprint1-Figma Design](https://www.figma.com/design/yUduWbPZFGor6XOevaXh5A/capstone?node-id=0-1&p=f&t=j1N8k6gqnfjUjT5a-0)
+[Sprint1-figma](https://www.figma.com/design/yUduWbPZFGor6XOevaXh5A/capstone?node-id=1-744&t=anPN9GV1ubU1n7lY-1)
 
 📑 Project Documentation
 
