@@ -24,7 +24,7 @@ AI ToolKit – Project Deliverables
 ***
 # Sprint 2
 
-*[sprint2-Presentation Pdf](https://drive.google.com/file/d/15gXJSmafnqIrrxF5ztVGj3iYO9M7T0hg/view?usp=sharing)
+* [sprint2-Presentation Pdf](https://drive.google.com/file/d/15gXJSmafnqIrrxF5ztVGj3iYO9M7T0hg/view?usp=sharing)
 
 📑 Project Documentation
 
