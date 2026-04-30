@@ -9,7 +9,7 @@ AI ToolKit – Project Deliverables
 
 📈 Sprint Burndown Charts & Completed Tasks
 ![Burndown](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Charts/sprint1_burndown.png)
-[Sprint 1 – Completed Tasks](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
+
 
 
 ***
