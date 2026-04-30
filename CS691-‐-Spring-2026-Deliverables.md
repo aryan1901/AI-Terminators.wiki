@@ -57,3 +57,9 @@ AI ToolKit – Project Deliverables
 
 * 🔗 [View Context Diagram](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture%20diagrams/context_diagram.png)
 
+* 🔗 [View Sequence Diagram](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture%20diagrams/sequence_diagram.png)
+
+* 🔗 [View State Diagram](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture%20diagrams/state_diagram.png)
+
+* 🔗 [View Database Schema](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture%20diagrams/database_schema.png)
+
