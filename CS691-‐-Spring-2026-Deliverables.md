@@ -21,6 +21,9 @@ AI ToolKit – Project Deliverables
 * [Sprint1-Figma Design](https://www.figma.com/design/yUduWbPZFGor6XOevaXh5A/capstone?node-id=0-1&p=f&t=j1N8k6gqnfjUjT5a-0)
 * [Sprint1-Presentation](https://docs.google.com/presentation/d/1BrKYiefDhqHqm707fM1g1qmde8rNsqOA/edit?usp=sharing&ouid=114905883725204596374&rtpof=true&sd=true)
 
+ ## Sprint 1 Burndown Chart
+![Burndown](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Charts/sprint1_burndown.png)
+
 ***
 # Sprint 2
 
