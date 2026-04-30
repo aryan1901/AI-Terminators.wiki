@@ -46,3 +46,9 @@ AI ToolKit – Project Deliverables
 🤝 Team Working Agreement
 
 [Team Working Agreement (PDF)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)|[Download Team Working Agreement (Word Document)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
+
+## Velocity Chart
+
+![Velocity](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/velocity_chart.png)
+
+[Open in full view](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/velocity_chart.png)
