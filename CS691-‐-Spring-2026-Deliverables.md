@@ -49,6 +49,5 @@ AI ToolKit – Project Deliverables
 
 ## Velocity Chart
 
-![Velocity](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/velocity_chart.png)
+![Velocity](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/velocity_chart_v2.png)
 
-[Open in full view](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/velocity_chart.png)
