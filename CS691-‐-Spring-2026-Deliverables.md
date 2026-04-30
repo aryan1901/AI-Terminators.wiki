@@ -53,5 +53,5 @@ AI ToolKit – Project Deliverables
 
 ## Architecture Diagrams
 
-* 🔗 [View Architecture Diagram](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture/system_architecture.png)
+* 🔗 [View Architecture Diagram](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture/System-Architecture.png)
 
