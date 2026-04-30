@@ -50,3 +50,10 @@ AI ToolKit – Project Deliverables
 ## Velocity Chart
 
 [View Velocity Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/velocity_chart_v2.png)
+
+## Architecture Diagrams
+
+* ## System Architecture Diagram
+
+🔗 [View Architecture Diagram](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Architecture/system_architecture.png)
+
