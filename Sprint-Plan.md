@@ -6,8 +6,6 @@
 - [Sprint 1 Planning](Sprint-1-Planning)
 - [Sprint 2 Planning](Sprint-2-Planning)
 - [Sprint 3 Planning](Sprint-3-Planning)
-- [Sprint 4 Planning](Sprint-4-Planning)
-- [Sprint 5 Planning](Sprint-5-Planning)
 
 ---
 
