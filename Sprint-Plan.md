@@ -3,7 +3,7 @@
 ## 📌 All Sprints
 
 - [Sprint 0 Planning](Sprint-0-Planning)
-- [Sprint 1 Planning](Sprint-1-Planning)
+- [Sprint 1 Planning]
 - [Sprint 2 Planning](Sprint-2-Planning)
 - [Sprint 3 Planning](Sprint-3-Planning)
 
