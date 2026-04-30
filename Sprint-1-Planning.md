@@ -92,3 +92,46 @@
 <li>UI/UX enhancements</li>
 <li>Advanced dashboard analytics</li>
 </ul>
+
+<!-- SPRINT RETROSPECTIVE -->
+<h2 style="color:#ffffff;">Sprint 1 Retrospective</h2>
+
+<table style="width:100%; border-collapse:collapse; background:#0d1117; color:#c9d1d9;">
+<tr style="background:#161b22;">
+<th>What Went Well</th>
+<th>What Didn’t Go Well</th>
+</tr>
+
+<tr>
+<td>
+<ul>
+<li>Authentication system implemented successfully</li>
+<li>Frontend and backend integration worked correctly</li>
+<li>MongoDB database connection established</li>
+<li>API testing with Postman verified functionality</li>
+<li>Team collaboration was effective</li>
+</ul>
+</td>
+
+<td>
+<ul>
+<li>Some tasks took longer than expected</li>
+<li>Minor bugs during API integration</li>
+<li>UI improvements were delayed</li>
+<li>One user story was not completed</li>
+</ul>
+</td>
+</tr>
+</table>
+
+---
+
+<h3 style="color:#ffffff;">Improvements for Next Sprint</h3>
+
+<ul style="color:#c9d1d9;">
+<li>Improve sprint planning and task estimation</li>
+<li>Allocate more time for testing and debugging</li>
+<li>Complete remaining user story</li>
+<li>Improve dashboard UI and user experience</li>
+<li>Maintain better communication and tracking</li>
+</ul>
