@@ -31,7 +31,6 @@ AI ToolKit – Project Deliverables
 * [Sprint-2 Presentation PPT](https://docs.google.com/presentation/d/1gXKF7H6pMLmSNEPJQWYmgftaNViCwOMG/edit?usp=sharing&ouid=114905883725204596374&rtpof=true&sd=true)
 * [Sprint 3 Burndown Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint2_burndown.png)
 
-[Open in full view](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint2_burndown.png)
 📑 Project Documentation
 
 [Project Overview](https://github.com/aryan1901/AI-Terminators/wiki/Project-Overview)
