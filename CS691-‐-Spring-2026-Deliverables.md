@@ -1,12 +1,4 @@
 AI ToolKit – Project Deliverables
-📊 Presentations (Sprint Reviews)
-
-[Watch Sprint 1 Presentation Video](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-1a. [View Sprint 1 Presentation Slides (PDF)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
-1b. [Download Sprint 1 Presentation Slides (PowerPoint)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
-
 ***
 # Sprint 0
 
