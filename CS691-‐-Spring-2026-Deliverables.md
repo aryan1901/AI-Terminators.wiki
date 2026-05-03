@@ -7,6 +7,11 @@ AI ToolKit – Project Deliverables
 
 1b. [Download Sprint 1 Presentation Slides (PowerPoint)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
 
+***
+# Sprint 0
+
+* [Sprint0-presentation](ProjectDocs/Artifacts/Additional Project Artifacts/Product Personas/Sprint_0_Presentation.pptx)
+
 
 ***
 # Sprint 1 
