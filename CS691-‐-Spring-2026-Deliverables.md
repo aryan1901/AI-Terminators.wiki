@@ -10,8 +10,9 @@ AI ToolKit – Project Deliverables
 ***
 # Sprint 0
 
-* ⬇️ [Download Sprint 0 Presentation](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Sprint_0_Presentation.pptx)
+* # Sprint 0
 
+* [Sprint0 Presentation](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Sprint_0_Presentation.pptx)
 
 ***
 # Sprint 1 
