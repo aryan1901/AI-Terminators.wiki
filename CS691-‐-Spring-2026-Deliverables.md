@@ -6,7 +6,7 @@ AI ToolKit – Project Deliverables
  
 * [Sprint0Presentationpdf](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Sprint_0_Presentation.pdf)
 
-* [ProjectDescription(https://github.com/aryan1901/AITerminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Documentation/ProjectDescription.docx)
+* [ProjectDescription](https://github.com/aryan1901/AITerminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Documentation/ProjectDescription.docx)
 
 ***
 # Sprint 1 
