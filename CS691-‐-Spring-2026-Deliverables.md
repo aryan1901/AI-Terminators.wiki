@@ -5,6 +5,7 @@ AI ToolKit – Project Deliverables
 * [Sprint0 Presentation](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Sprint_0_Presentation.pptx) 
 * [Sprint0Presentationpdf](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Sprint_0_Presentation.pdf)
 * [Project Description](https://github.com/aryan1901/AI-Terminators/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Documentation/Project%20Description.docx)
+* [Figma Design](https://www.figma.com/proto/yUduWbPZFGor6XOevaXh5A/capstone?node-id=1-2&t=yhN9lsMCmWTucdbd-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1)
 
 ***
 # Sprint 1 
