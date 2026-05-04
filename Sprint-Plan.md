@@ -14,7 +14,7 @@
 - [Sprint 0 Burndown Chart](Sprint-0-Burndown-Chart)
 - [Sprint 1 Burndown Chart](Sprint-1-Burndown-Chart)
 - [Sprint 2 Burndown Chart](Sprint-2-Burndown-Chart)
-
+- [Sprint 3 Burndown Chart](Sprint-3-Burndown-Chart)
 ---
 
 ## 📈 Velocity
