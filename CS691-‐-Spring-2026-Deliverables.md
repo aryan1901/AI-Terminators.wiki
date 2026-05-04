@@ -30,12 +30,11 @@ AI ToolKit – Project Deliverables
 ***
 # Sprint 3 
 
-* [Sprint3-Demo](https://drive.google.com/file/d/10_J2IsXTmBgguqMe8hloFosy-wjnxjXy/view?usp=sharing)
-* [Sprint3-Presenation Pdf](https://drive.google.com/file/d/1timMVhc37Ab7yKo8NC0a-gDozhE2G1dj/view?usp=sharing)
-* [Sprint3-Presentation Video](https://drive.google.com/file/d/19q9x-Ztfbh01g45lVWa8xKGdrglIpBAv/view?usp=sharing)
+* [Sprint3-Demo]()
+* [Sprint3-Presenation Pdf]()
 * [Sprint3-Figma Design](https://www.figma.com/design/yUduWbPZFGor6XOevaXh5A/capstone?node-id=0-1&p=f&t=j1N8k6gqnfjUjT5a-0)
-* [Sprint3-Presentation](https://docs.google.com/presentation/d/1BrKYiefDhqHqm707fM1g1qmde8rNsqOA/edit?usp=sharing&ouid=114905883725204596374&rtpof=true&sd=true)
-* [Sprint 1 Burndown Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint3_burndown_final.png)
+* [Sprint3-Presentation]()
+* [Sprint 3 Burndown Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint3_burndown_final.png)
 
 
 
