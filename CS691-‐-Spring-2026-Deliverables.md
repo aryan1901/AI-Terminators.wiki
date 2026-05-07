@@ -31,7 +31,7 @@ AI ToolKit – Project Deliverables
 # Sprint 3 
 
 * [Sprint3-Demo]()
-* [Sprint3-Presenation Pdf]()
+* [Sprint3-Presenation Pdf](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/PresentationSprint3.pdf)
 * [Sprint-2 Presenation Video](https://drive.google.com/file/d/1U_Y5Eswg1A8okeFcCvzBF6GgIH9Zna7H/view?usp=sharing)
 * [Sprint3-Figma Design](https://www.figma.com/design/yUduWbPZFGor6XOevaXh5A/capstone?node-id=0-1&p=f&t=j1N8k6gqnfjUjT5a-0)
 * [Sprint3-Presentation](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/PresentationSprint3.pptx)
