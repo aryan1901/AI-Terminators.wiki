@@ -51,6 +51,8 @@
 
 [Sprint Plan](https://github.com/aryan1901/AI-Terminators/wiki/Sprint-Plan)
 
+[Project Documentation](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/AI_Toolkit_Hub_Documentation.docx)
+
 🤝 Team Working Agreement
 
 [Team Working Agreement (PDF)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)|[Download Team Working Agreement (Word Document)](https://github.com/aryan1901/AI-Terminators/wiki/_new#)
