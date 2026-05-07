@@ -1,4 +1,4 @@
-AI ToolKit – Project Deliverables
+> AI ToolKit – Project Deliverables
 ***
 # Sprint 0
 
@@ -25,14 +25,14 @@ AI ToolKit – Project Deliverables
 * [Sprint-2 Presenation Video](https://drive.google.com/file/d/1U_Y5Eswg1A8okeFcCvzBF6GgIH9Zna7H/view?usp=sharing)
 * [Sprint-2 Figma Design](https://www.figma.com/proto/yUduWbPZFGor6XOevaXh5A/capstone?node-id=1-2&t=demkSfp0yb638H90-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1)
 * [Sprint-2 Presentation PPT](https://docs.google.com/presentation/d/1gXKF7H6pMLmSNEPJQWYmgftaNViCwOMG/edit?usp=sharing&ouid=114905883725204596374&rtpof=true&sd=true)
-* [Sprint 3 Burndown Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint2_burndown.png)
+* [Sprint 2 Burndown Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint2_burndown.png)
 
 ***
 # Sprint 3 
 
-* [Sprint3-Demo]()
+* [Sprint3-Demo](https://drive.google.com/file/d/1Uijo1AI8DVqUkQ7G6jNi0ipjnS02EgWr/view?usp=sharing)
 * [Sprint3-Presenation Pdf](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/PresentationSprint3.pdf)
-* [Sprint-2 Presenation Video](https://drive.google.com/file/d/1U_Y5Eswg1A8okeFcCvzBF6GgIH9Zna7H/view?usp=sharing)
+* [Sprint-3 Presenation Video](https://drive.google.com/file/d/1R8vNEZYwL-Z7DHLBVICNwB31APm5andp/view?usp=sharing)
 * [Sprint3-Figma Design](https://www.figma.com/design/yUduWbPZFGor6XOevaXh5A/capstone?node-id=0-1&p=f&t=j1N8k6gqnfjUjT5a-0)
 * [Sprint3-Presentation](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/PresentationSprint3.pptx)
 * [Sprint 3 Burndown Chart](https://raw.githubusercontent.com/aryan1901/AI-Terminators/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Charts/sprint3_burndown_final.png)
